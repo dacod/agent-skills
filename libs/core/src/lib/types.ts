@@ -61,6 +61,7 @@ export const AGENT_TYPES = [
   'codex',
   'gemini',
   'antigravity',
+  'pi',
   'roo',
   'kilocode',
   'amazon-q',

@@ -77,6 +77,7 @@ describe('agents service', () => {
       'kiro',
       'codex',
       'opencode',
+      'pi',
       'roo',
       'sourcegraph',
       'tabnine',
@@ -101,6 +102,13 @@ describe('agents service', () => {
       description: 'Open-source AI coding terminal',
       skillsDir: '.opencode/skills',
       globalSkillsDir: join('/home/tester', '.config/opencode/skills'),
+    })
+    expect(getAgentConfig(ports, 'pi')).toMatchObject({
+      name: 'pi',
+      displayName: 'Pi',
+      description: 'Minimal terminal coding harness by Earendil Works',
+      skillsDir: '.pi/skills',
+      globalSkillsDir: join('/home/tester', '.pi/agent/skills'),
     })
   })
 
@@ -151,6 +159,7 @@ describe('agents service', () => {
       'augment',
       'tabnine',
       'opencode',
+      'pi',
       'sourcegraph',
       'droid',
     ])

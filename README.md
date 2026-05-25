@@ -87,6 +87,7 @@ Install skills to any of these AI coding agents:
 | **[GitHub Copilot](https://github.com/features/copilot)** |                  **[Kilo Code](https://kilocode.ai)**                  | **[OpenCode](https://github.com/opencode-ai/opencode)** |
 |       **[Windsurf](https://codeium.com/windsurf)**        |                     **[Kiro](https://kiro.dev/)**                      |  **[Sourcegraph Cody](https://sourcegraph.com/cody)**   |
 |                                                           |    **[OpenAI Codex](https://openai.com/index/introducing-codex/)**     |         **[Tabnine](https://www.tabnine.com)**          |
+|                                                           |                        **[Pi](https://pi.dev)**                        |                                                         |
 |                                                           |                    **[Roo Code](https://roo.dev)**                     |                                                         |
 |                                                           |                    **[TRAE](https://docs.trae.ai)**                    |                                                         |
 
@@ -124,7 +125,7 @@ This launches an interactive wizard:
 
 1. **Choose Action** — "Install skills" or "Update installed skills"
 2. **Browse & Select** — Filter by category or search
-3. **Choose agents** — Pick target agents (Cursor, Claude Code, etc.)
+3. **Choose agents** — Pick target agents (Cursor, Claude Code, Pi, etc.)
 4. **Installation method** — Copy (recommended) or Symlink
 5. **Scope** — Global (user home) or Local (project only)
 
@@ -151,6 +152,7 @@ agent-skills install -s aws-advisor coding-guidelines docs-writer
 
 # Install to specific agents
 agent-skills install -s my-skill -a cursor claude-code
+agent-skills install -s my-skill -a pi
 
 # Install multiple skills to multiple agents
 agent-skills install -s aws-advisor nx-workspace -a cursor windsurf cline

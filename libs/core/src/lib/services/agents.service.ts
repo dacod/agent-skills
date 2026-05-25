@@ -167,6 +167,14 @@ const agentDefinitions: Record<AgentType, AgentDefinition> = {
       ports.fs.existsSync(join(projectRoot, '.opencode')) ||
       ports.fs.existsSync(join(projectRoot, '.config/opencode')),
   },
+  pi: {
+    displayName: 'Pi',
+    description: 'Minimal terminal coding harness by Earendil Works',
+    skillsDir: '.pi/skills',
+    globalSkillsDir: (home) => join(home, '.pi/agent/skills'),
+    detectInstalled: ({ home, projectRoot, ports }) =>
+      ports.fs.existsSync(join(home, '.pi/agent')) || ports.fs.existsSync(join(projectRoot, '.pi')),
+  },
   sourcegraph: {
     displayName: 'Sourcegraph Cody',
     description: 'AI assistant with codebase context',

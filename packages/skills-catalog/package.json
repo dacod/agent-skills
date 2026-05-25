@@ -2,6 +2,12 @@
   "name": "@tech-leads-club/skills-catalog",
   "version": "0.14.3",
   "description": "Skills catalog registry for agent-skills CLI (CDN distribution)",
+  "keywords": [
+    "agent-skills",
+    "skills",
+    "pi",
+    "pi-package"
+  ],
   "author": "Tech Leads Club",
   "license": "MIT",
   "type": "module",
@@ -17,6 +23,11 @@
     "skills-registry.json",
     "skills/"
   ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
   "devDependencies": {
     "chalk": "^5.6.2"
   }
